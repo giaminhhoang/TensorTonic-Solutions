@@ -7,7 +7,7 @@ def mean_median_mode(x: list) -> dict:
     """
     # Write code here
     c = Counter(x)
-    mode = max(x)
+    mode = c.most_common(1)[0][0]
     for pair in c.items():
         if pair[1] == c.most_common(1)[0][1]:
             if pair[0] < mode:
